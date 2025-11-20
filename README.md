@@ -1,0 +1,1 @@
+// This vehicle management system demonstrates the applicattion of object-oriented programming principes in C++. It employs inheritance, polymorphism, exception handling and file processing to model and manage different types of vehicles.
